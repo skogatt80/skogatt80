@@ -20,8 +20,8 @@ au tableau de bord, en soignant la qualité des données et la rigueur statistiq
 |---|---|---|
 | [decarbo-industrie-fr](https://github.com/skogatt80/decarbo-industrie-fr) | Cartographie et suivi de la décarbonation des sites industriels français, reconstruits **uniquement à partir de données publiques** (EU ETS, IREP, Géorisques, SIRENE, ADEME) : émissions, trajectoires, aides, tableau de bord par territoire | Python, DuckDB, Polars, Parquet, R, Shiny, sf, Leaflet |
 | [abide-neuroimaging](https://github.com/skogatt80/abide-neuroimaging) | Étude de cas (cours AI for Healthcare, GIST) : prétraitement IRM structurelle et fonctionnelle de 40 enfants de la base ABIDE, contrôle qualité automatisé, analyses de groupe (GLM, connectivité fonctionnelle, FDR) | FSL, ANTs, Docker, nibabel, nilearn |
-| rag-vault *(dépôt bientôt public)* | RAG 100 % local sur une base de notes, évalué sur 30 questions : hit@5 de 28/30 en recherche dense, **30/30** avec recherche hybride pgvector et reranker | LlamaIndex, Ollama, PostgreSQL/pgvector, Chroma |
-| jarvis *(dépôt bientôt public)* | Assistant vocal local en français : reconnaissance vocale, RAG, synthèse vocale, mémoire entre sessions. 1,4 à 5,5 s jusqu'au premier son sur GPU portable | faster-whisper, Piper, LangGraph, PostgreSQL |
+| [rag-vault](https://github.com/skogatt80/rag-vault) | RAG 100 % local sur une base de notes, évalué sur 30 questions : hit@5 de 28/30 en recherche dense, **30/30** avec recherche hybride pgvector et reranker. Corpus de démo public pour reproduire l'évaluation | LlamaIndex, Ollama, PostgreSQL/pgvector, Chroma, MCP |
+| [jarvis](https://github.com/skogatt80/jarvis) | Assistant vocal local en français : reconnaissance vocale, RAG, synthèse vocale, hors ligne. 1,4 à 5,5 s jusqu'au premier son sur GPU portable | faster-whisper, Piper, Ollama, PostgreSQL |
 
 ## Outils
 
