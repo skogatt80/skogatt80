@@ -35,4 +35,5 @@ fonctionnelle, correction FDR) et prédiction en leave-one-out. Étude de cas à
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mathys-lampe-67358b2b4)
+- [LinkedIn](https://www.linkedin.com/in/mathys-lampe-67358b2b4)
+- **Mail** : mathys.lampe@etu.imt-nord-europe.fr
